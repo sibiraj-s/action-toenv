@@ -14,6 +14,16 @@ All notable changes to this project will be documented in this file.
 > - Internal
 > - Unreleased
 
+## v1.1.0 (2026-12-26)
+
+#### Enhancements
+
+- Run action on Node.js 24
+
+#### Dependency Updates
+
+- Update @actions/core to v3.0.1
+
 ## v1.0.3 (2024-10-22)
 
 #### Bug Fixes
