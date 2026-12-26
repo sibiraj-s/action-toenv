@@ -6,7 +6,7 @@
     "rootDir": "./src",
     "moduleResolution": "Bundler",
     "sourceMap": true,
-    "outDir": "./dist",
+    "outDir": "./lib",
     "noImplicitAny": true,
     "esModuleInterop": true,
     "forceConsistentCasingInFileNames": true,
@@ -15,5 +15,5 @@
     "types": ["node"],
     "newLine": "lf"
   },
-  "exclude": ["./dist", "./node_modules", "./__tests__", "./coverage"]
+  "exclude": ["./dist", "./lib", "./node_modules", "./__tests__", "./coverage"]
 }
